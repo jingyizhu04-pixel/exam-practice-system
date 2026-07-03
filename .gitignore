@@ -1,0 +1,19 @@
+# 临时调试文件
+debug_*.py
+debug_*.ps1
+debug_*.txt
+
+# 部署脚本（仅开发临时使用）
+deploy*.js
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
